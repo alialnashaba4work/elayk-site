@@ -1,6 +1,6 @@
 // Offline cache for the Elayk colours app. The version and file list are filled in by scripts/build.mjs.
-const CACHE = 'elayk-5ba8e4d8fa';
-const FILES = ["./","apple-touch-icon.png","favicon-64.png","favicon.ico","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest","img/src-1.png","img/src-2.png","img/src-3.png","img/src-4.png","fonts/qomra-400.woff2","fonts/qomra-500.woff2","fonts/qomra-700.woff2","fonts/qomra-800.woff2"];
+const CACHE = 'elayk-54c012a801';
+const FILES = ["./","apple-touch-icon.png","favicon-64.png","favicon.ico","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest","img/logo.png","img/src-1.png","img/src-2.png","img/src-3.png","img/src-4.png","fonts/qomra-400.woff2","fonts/qomra-500.woff2","fonts/qomra-700.woff2","fonts/qomra-800.woff2"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
